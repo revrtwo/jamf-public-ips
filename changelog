@@ -1,0 +1,47 @@
+{
+  "changelog": [
+    {
+      "publish_date": "2026-05-27-19-30-25",
+      "changes": [
+        {
+          "service": "jamf_pro_cloud",
+          "provider": "azure",
+          "region": "centralus",
+          "traffic": "outbound",
+          "additions": {
+            "ip_prefixes": [
+              "52.165.253.80/32",
+              "52.165.253.84/32",
+              "52.165.253.91/32",
+              "52.165.253.89/32"
+            ]
+          },
+          "removals": {
+            "ip_prefixes": [
+              "52.173.220.64/32"
+            ]
+          }
+        },
+        {
+          "service": "jamf_pro_cloud",
+          "provider": "azure",
+          "region": "germanywestcentral",
+          "traffic": "outbound",
+          "additions": {
+            "ip_prefixes": [
+              "20.79.34.231/32",
+              "20.79.34.226/32",
+              "20.79.34.238/32",
+              "20.79.34.228/32"
+            ]
+          },
+          "removals": {
+            "ip_prefixes": [
+              "20.218.173.224/32"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
